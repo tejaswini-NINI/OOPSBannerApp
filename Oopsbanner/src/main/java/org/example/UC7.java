@@ -1,20 +1,9 @@
 package org.example;
-
-/**
- * OOPSBannerApp
- *
- * This program prints "OOPS" as a banner using
- * CharacterPattern class for better modularity.
- *
- * @author
- * @version 1.0
- */
-public class UC7 {
+public class UC7{
 
     public static void main(String[] args) {
 
-        // Define patterns
-        CharacterPattern O = new CharacterPattern('O', new String[] {
+        String[] O = {
                 " ***** ",
                 "*     *",
                 "*     *",
@@ -22,9 +11,9 @@ public class UC7 {
                 "*     *",
                 "*     *",
                 " ***** "
-        });
+        };
 
-        CharacterPattern P = new CharacterPattern('P', new String[] {
+        String[] P = {
                 " ***** ",
                 "*     *",
                 "*     *",
@@ -32,9 +21,9 @@ public class UC7 {
                 "*      ",
                 "*      ",
                 "*      "
-        });
+        };
 
-        CharacterPattern S = new CharacterPattern('S', new String[] {
+        String[] S = {
                 " ***** ",
                 "*      ",
                 "*      ",
@@ -42,25 +31,12 @@ public class UC7 {
                 "      *",
                 "      *",
                 " ***** "
-        });
+        };
 
-        // Word: OOPS
-        CharacterPattern[] word = {O, O, P, S};
+        int height = 7;
 
-        String[] banner = new String[7];
-
-        // Build banner line by line
-        for (int i = 0; i < 7; i++) {
-            String line = "";
-            for (CharacterPattern cp : word) {
-                line += cp.getPattern()[i] + "  ";
-            }
-            banner[i] = line;
-        }
-
-        // Print banner
-        for (String line : banner) {
-            System.out.println(line);
+        for (int i = 0; i < height; i++) {
+            System.out.println(O[i] + "  " + O[i] + "  " + P[i] + "  " + S[i]);
         }
     }
 }
